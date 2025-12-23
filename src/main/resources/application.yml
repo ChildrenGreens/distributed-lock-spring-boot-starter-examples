@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+distributed:
+  lock:
+    prefix: lock
+spring:
+  profiles:
+    active: redisson
