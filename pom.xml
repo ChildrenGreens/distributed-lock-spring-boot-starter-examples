@@ -7,7 +7,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.5.9</version>
+        <version>4.0.1</version>
         <relativePath/>
     </parent>
 
@@ -18,7 +18,7 @@
     <properties>
         <java.version>17</java.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <distributed-lock.version>0.0.1</distributed-lock.version>
+        <distributed-lock.version>0.1.0</distributed-lock.version>
     </properties>
 
     <dependencies>
@@ -30,10 +30,6 @@
             <groupId>com.childrengreens</groupId>
             <artifactId>distributed-lock-spring-boot-starter</artifactId>
             <version>${distributed-lock.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-aop</artifactId>
         </dependency>
         <dependency>
             <groupId>org.redisson</groupId>
